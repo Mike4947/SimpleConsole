@@ -1,0 +1,19 @@
+name: SimpleConsole
+version: '1.0'
+main: com.exemple.simpleConsole.SimpleConsole
+api-version: '1.21'
+prefix: Simple-Console
+load: STARTUP
+authors: [ Mike4947 ]
+description: Makes Console Easy For Everyone
+
+commands:
+  sconsole:
+    description: SimpleConsole control (help / status / toggle)
+    usage: /sconsole help|status|toggle
+    aliases: [sc, console]
+
+permissions:
+  simpleconsole.toggle:
+    description: Allows toggling SimpleConsole behavior
+    default: op

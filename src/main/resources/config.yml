@@ -1,0 +1,11 @@
+# SimpleConsole configuration
+# enabled: whether the plugin should format lifecycle messages
+enabled: true
+
+# Optional: catch uncaught exceptions and print a short formatted header
+# WARNING: enabling this installs a default uncaught exception handler for the JVM.
+# Use only if you want SimpleConsole to print uncaught exceptions neatly.
+catch-uncaught-exceptions: false
+
+# If uncaught exception catching is enabled, whether to print full stack traces
+print-exception-stack: false
